@@ -2,7 +2,7 @@
   "method_version": "MTR-Multitemporal-v2.0",
   "operational_version": "MTR-Multitemporal-v2.1",
   "reference_signals": 323,
-  "updated_at": "2026-12-01T12:00:52+00:00",
+  "updated_at": "2026-12-02T18:21:16+00:00",
   "signals": [
     {
       "signal_id": "MTR-Weekly-Cross-v2.0:QNST:2019-01-17",
@@ -12281,6 +12281,137 @@
           "close_vs_level_atr": 0.48443088600103124,
           "close_location": 0.7362589638067003,
           "event_volume_ratio": 0.6670173425869453
+        }
+      },
+      "cooldown_sessions": 10,
+      "suppressed_by_cooldown": null,
+      "actionable": true,
+      "operational_actionable": false,
+      "operational_suppressed_by_cooldown": null,
+      "operational_cooldown_gap_sessions": null,
+      "operational_reason": "trend_rejected",
+      "reference_complete": false
+    },
+    {
+      "signal_id": "MTR-LM2-v2.0:AGL:2026-12-01",
+      "method_version": "MTR-Multitemporal-v2.0",
+      "grade": "A+",
+      "ticker": "AGL",
+      "formation_date": "2026-11-27",
+      "event_date": "2026-12-01",
+      "event_day": 2,
+      "formation_close": 85.75,
+      "atr_abs20": 9.21035041809082,
+      "adv20": 27552376.32408142,
+      "universe_momentum_percentile": 0.9982748706152962,
+      "swing_score": 0.8160919540229885,
+      "swing_rank_percentile": 0.9770114942528736,
+      "momentum_percentile_d10": 0.9827586206896551,
+      "atr_percentile_d10": 0.8563218390804598,
+      "return_volume_percentile_d10": 0.6091954022988506,
+      "sma200_slope_percentile_d10": 0.9655172413793104,
+      "expansion_peak_atr": 0.3376636576435735,
+      "pullback_from_peak_atr": -0.20520385260653398,
+      "close_vs_level_atr": 0.13245980503703947,
+      "close_location": 0.7548547127726652,
+      "event_volume_ratio": 0.6336239811049351,
+      "event_volume_change": -0.3663760188950649,
+      "event_body_atr": 0.15526014106553404,
+      "event_body_return": -0.016176473761226662,
+      "event_open": 88.4000015258789,
+      "event_high": 88.98999786376953,
+      "event_low": 80.75,
+      "event_close": 86.97000122070312,
+      "entry_rule": "Apertura ajustada de la siguiente sesión",
+      "entry_date": null,
+      "entry_open": null,
+      "r5": null,
+      "mfe5": null,
+      "mae5": null,
+      "r10": null,
+      "mfe10": null,
+      "mae10": null,
+      "base_retest_grade": "A",
+      "lm2_grade": "A+",
+      "lm2_quality_points": 3,
+      "lm2_quality_checks": {
+        "non_negative_formation_gap": true,
+        "high_atr_percentile": true,
+        "strong_sma200_slope": true
+      },
+      "formation_gap": 0.017018821380150984,
+      "formation_atr_percentile_d10": 0.8563218390804598,
+      "formation_sma200_slope20": 0.12268892244739082,
+      "operational_version": "MTR-Multitemporal-v2.1",
+      "trend_gate": {
+        "policy_version": "MTR-TrendGate-v1.0",
+        "as_of": "2026-12-01",
+        "status": "rejected",
+        "passed": false,
+        "checks": {
+          "price_above_sma50": false,
+          "sma50_above_sma200": true,
+          "sma50_rising20": true,
+          "sma200_rising20": true,
+          "drawdown20_within_limit": false
+        },
+        "failed_conditions": [
+          "price_above_sma50",
+          "drawdown20_within_limit"
+        ],
+        "close": 86.97000122070312,
+        "sma50": 91.24899978637696,
+        "sma200": 73.40452502250672,
+        "sma50_slope20": 0.040840163283590414,
+        "sma200_slope20": 0.12420212765953575,
+        "max_close20": 116.75,
+        "drawdown20": -0.2550749360111081,
+        "return20": 0.0039247833090718665
+      },
+      "source": "lm2",
+      "signal_sources": [
+        "lm2"
+      ],
+      "is_confluence": false,
+      "monthly_grade": null,
+      "weekly_grade": null,
+      "source_grades": {
+        "lm2": "A+"
+      },
+      "formation_dates": {
+        "lm2": "2026-11-27"
+      },
+      "source_method_versions": {
+        "lm2": "MTR-LM2-v2.0"
+      },
+      "source_signal_ids": {
+        "lm2": "MTR-LM2-v2.0:AGL:2026-12-01"
+      },
+      "source_details": {
+        "lm2": {
+          "formation_date": "2026-11-27",
+          "formation_close": 85.75,
+          "atr_abs20": 9.21035041809082,
+          "adv20": 27552376.32408142,
+          "universe_momentum_percentile": 0.9982748706152962,
+          "swing_score": 0.8160919540229885,
+          "swing_rank_percentile": 0.9770114942528736,
+          "momentum_percentile_d10": 0.9827586206896551,
+          "atr_percentile_d10": 0.8563218390804598,
+          "return_volume_percentile_d10": 0.6091954022988506,
+          "sma200_slope_percentile_d10": 0.9655172413793104,
+          "lm2_quality_points": 3,
+          "lm2_quality_checks": {
+            "non_negative_formation_gap": true,
+            "high_atr_percentile": true,
+            "strong_sma200_slope": true
+          },
+          "formation_gap": 0.017018821380150984,
+          "formation_atr_percentile_d10": 0.8563218390804598,
+          "formation_sma200_slope20": 0.12268892244739082,
+          "close_vs_level_atr": 0.13245980503703947,
+          "close_location": 0.7548547127726652,
+          "event_volume_ratio": 0.6336239811049351
         }
       },
       "cooldown_sessions": 10,
@@ -32964,10 +33095,10 @@
           "price_above_sma50"
         ],
         "close": 892.529541015625,
-        "sma50": 969.1665795898438,
-        "sma200": 524.5716918945312,
-        "sma50_slope20": 0.1128347797199134,
-        "sma200_slope20": 0.1602807602701546,
+        "sma50": 969.1665673828124,
+        "sma200": 524.5716873931884,
+        "sma50_slope20": 0.11283478442110151,
+        "sma200_slope20": 0.16028076186596651,
         "max_close20": 991.4839477539062,
         "drawdown20": -0.09980434576117059,
         "return20": -0.04871162169604615
@@ -33351,10 +33482,10 @@
           "sma50_rising20"
         ],
         "close": 245.05645751953125,
-        "sma50": 230.68699279785156,
-        "sma200": 147.1802744293213,
-        "sma50_slope20": -0.03415003935507421,
-        "sma200_slope20": 0.09851907098869539,
+        "sma50": 230.68699432373046,
+        "sma200": 147.18027503967286,
+        "sma50_slope20": -0.034150037902814456,
+        "sma200_slope20": 0.09851907147820116,
         "max_close20": 250.9551544189453,
         "drawdown20": -0.023504984040163435,
         "return20": 0.5000612259594706
@@ -34050,9 +34181,9 @@
         "failed_conditions": [],
         "close": 540.9906005859375,
         "sma50": 485.8196368408203,
-        "sma200": 290.06490226745603,
-        "sma50_slope20": 0.1176959413046601,
-        "sma200_slope20": 0.1670453907189271,
+        "sma200": 290.0649026489258,
+        "sma50_slope20": 0.11769593816572499,
+        "sma200_slope20": 0.16704539153725628,
         "max_close20": 587.5860595703125,
         "drawdown20": -0.07929980336573872,
         "return20": 0.10065013259883715
@@ -34308,9 +34439,9 @@
         ],
         "close": 945.5700073242188,
         "sma50": 855.4062841796875,
-        "sma200": 646.9053271484376,
+        "sma200": 646.9053276062011,
         "sma50_slope20": -0.00562898938822376,
-        "sma200_slope20": 0.10264672409751485,
+        "sma200_slope20": 0.10264672502116157,
         "max_close20": 945.5700073242188,
         "drawdown20": 0.0,
         "return20": 0.17041586799176933
