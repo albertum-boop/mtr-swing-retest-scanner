@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-02T18:21:16+00:00",
-  "cutoff": "2026-12-01",
+  "generated_at": "2026-12-03T22:11:11+00:00",
+  "cutoff": "2026-12-02",
   "monthly_formation_date": "2026-11-30",
   "lm2_formation_date": "2026-11-27",
   "weekly_formation_dates": [
     "2026-11-27"
   ],
-  "signals": 1,
+  "signals": 3,
   "source_counts": {
     "monthly_candidates": 36,
     "weekly_crossing_candidates": 8,
     "lm2_candidates": 35,
-    "monthly_signals": 0,
-    "lm2_signals": 1,
+    "monthly_signals": 2,
+    "lm2_signals": 2,
     "weekly_signals": 0,
-    "confluence_signals": 0,
+    "confluence_signals": 1,
     "cooldown_suppressed": 0,
-    "trend_blocked": 1,
+    "trend_blocked": 3,
     "operational_signals": 0
   },
   "pending_alerts": 0,
