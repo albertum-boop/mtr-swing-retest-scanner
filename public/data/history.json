@@ -2,7 +2,7 @@
   "method_version": "MTR-Multitemporal-v2.0",
   "operational_version": "MTR-Multitemporal-v2.1",
   "reference_signals": 323,
-  "updated_at": "2026-12-05T04:35:13+00:00",
+  "updated_at": "2026-12-08T08:22:40+00:00",
   "signals": [
     {
       "signal_id": "MTR-Weekly-Cross-v2.0:QNST:2019-01-17",
@@ -33095,10 +33095,10 @@
           "price_above_sma50"
         ],
         "close": 892.529541015625,
-        "sma50": 969.1665673828124,
-        "sma200": 524.5716871643067,
-        "sma50_slope20": 0.11283478442110151,
-        "sma200_slope20": 0.16028076214290898,
+        "sma50": 969.1665795898438,
+        "sma200": 524.5716921234131,
+        "sma50_slope20": 0.1128347797199134,
+        "sma200_slope20": 0.1602807611680086,
         "max_close20": 991.4839477539062,
         "drawdown20": -0.09980434576117059,
         "return20": -0.04871162169604615
@@ -34181,9 +34181,9 @@
         "failed_conditions": [],
         "close": 540.9906005859375,
         "sma50": 485.8196368408203,
-        "sma200": 290.06490283966065,
-        "sma50_slope20": 0.11769593816572499,
-        "sma200_slope20": 0.16704539122994677,
+        "sma200": 290.06490226745603,
+        "sma50_slope20": 0.1176959413046601,
+        "sma200_slope20": 0.1670453907189271,
         "max_close20": 587.5860595703125,
         "drawdown20": -0.07929980336573872,
         "return20": 0.10065013259883715
@@ -34439,9 +34439,9 @@
         ],
         "close": 945.5700073242188,
         "sma50": 855.4062841796875,
-        "sma200": 646.905326385498,
+        "sma200": 646.9053271484376,
         "sma50_slope20": -0.00562898938822376,
-        "sma200_slope20": 0.10264672523473672,
+        "sma200_slope20": 0.10264672409751485,
         "max_close20": 945.5700073242188,
         "drawdown20": 0.0,
         "return20": 0.17041586799176933
@@ -35057,6 +35057,118 @@
           "close_vs_level_atr": 0.5394792874476159,
           "close_location": 0.7328528009100186,
           "event_volume_ratio": 0.3817877586966094
+        }
+      },
+      "cooldown_sessions": 10,
+      "suppressed_by_cooldown": null,
+      "actionable": true,
+      "operational_actionable": false,
+      "operational_suppressed_by_cooldown": null,
+      "operational_cooldown_gap_sessions": null,
+      "operational_reason": "trend_rejected",
+      "reference_complete": false
+    },
+    {
+      "signal_id": "MTR-Swing-Retest-v2.0:DELL:2026-12-07",
+      "method_version": "MTR-Multitemporal-v2.0",
+      "grade": "A",
+      "ticker": "DELL",
+      "formation_date": "2026-11-30",
+      "event_date": "2026-12-07",
+      "event_day": 5,
+      "formation_close": 328.3999938964844,
+      "atr_abs20": 36.87499847412109,
+      "adv20": 3478611759.8913574,
+      "universe_momentum_percentile": 0.9908045977011494,
+      "swing_score": 0.82183908045977,
+      "swing_rank_percentile": 0.9770114942528736,
+      "momentum_percentile_d10": 0.9080459770114943,
+      "atr_percentile_d10": 0.9367816091954023,
+      "return_volume_percentile_d10": 0.6206896551724138,
+      "sma200_slope_percentile_d10": 0.735632183908046,
+      "expansion_peak_atr": 1.6024406449632815,
+      "pullback_from_peak_atr": -1.4467790588080582,
+      "close_vs_level_atr": 0.1556615861552232,
+      "close_location": 0.8650806969224621,
+      "event_volume_ratio": 0.7672833147707351,
+      "event_volume_change": -0.23271668522926492,
+      "event_body_atr": 0.004881985106676423,
+      "event_body_return": 0.0005390561683003003,
+      "event_open": 333.9599914550781,
+      "event_high": 336.5199890136719,
+      "event_low": 318.8800048828125,
+      "event_close": 334.1400146484375,
+      "entry_rule": "Apertura ajustada de la siguiente sesión",
+      "entry_date": null,
+      "entry_open": null,
+      "r5": null,
+      "mfe5": null,
+      "mae5": null,
+      "r10": null,
+      "mfe10": null,
+      "mae10": null,
+      "operational_version": "MTR-Multitemporal-v2.1",
+      "trend_gate": {
+        "policy_version": "MTR-TrendGate-v1.0",
+        "as_of": "2026-12-07",
+        "status": "rejected",
+        "passed": false,
+        "checks": {
+          "price_above_sma50": false,
+          "sma50_above_sma200": true,
+          "sma50_rising20": false,
+          "sma200_rising20": true,
+          "drawdown20_within_limit": true
+        },
+        "failed_conditions": [
+          "price_above_sma50",
+          "sma50_rising20"
+        ],
+        "close": 334.1400146484375,
+        "sma50": 426.4130749511719,
+        "sma200": 358.21837890625,
+        "sma50_slope20": -0.15475413818266925,
+        "sma200_slope20": 0.06405920858153635,
+        "max_close20": 376.17999267578125,
+        "drawdown20": -0.11175495466495156,
+        "return20": 0.017076114479607662
+      },
+      "source": "monthly",
+      "signal_sources": [
+        "monthly"
+      ],
+      "is_confluence": false,
+      "monthly_grade": "A",
+      "lm2_grade": null,
+      "weekly_grade": null,
+      "source_grades": {
+        "monthly": "A"
+      },
+      "formation_dates": {
+        "monthly": "2026-11-30"
+      },
+      "source_method_versions": {
+        "monthly": "MTR-Swing-Retest-v2.0"
+      },
+      "source_signal_ids": {
+        "monthly": "MTR-Swing-Retest-v2.0:DELL:2026-12-07"
+      },
+      "source_details": {
+        "monthly": {
+          "formation_date": "2026-11-30",
+          "formation_close": 328.3999938964844,
+          "atr_abs20": 36.87499847412109,
+          "adv20": 3478611759.8913574,
+          "universe_momentum_percentile": 0.9908045977011494,
+          "swing_score": 0.82183908045977,
+          "swing_rank_percentile": 0.9770114942528736,
+          "momentum_percentile_d10": 0.9080459770114943,
+          "atr_percentile_d10": 0.9367816091954023,
+          "return_volume_percentile_d10": 0.6206896551724138,
+          "sma200_slope_percentile_d10": 0.735632183908046,
+          "close_vs_level_atr": 0.1556615861552232,
+          "close_location": 0.8650806969224621,
+          "event_volume_ratio": 0.7672833147707351
         }
       },
       "cooldown_sessions": 10,
