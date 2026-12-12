@@ -21,15 +21,16 @@
     "lm2": "MTR-LM2-v2.0",
     "weekly": "MTR-Weekly-Cross-v2.0"
   },
-  "generated_at": "2026-12-11T12:10:42+00:00",
-  "cutoff": "2026-12-10",
+  "generated_at": "2026-12-12T12:25:02+00:00",
+  "cutoff": "2026-12-11",
   "formation_date": "2026-11-30",
   "monthly_formation_date": "2026-11-30",
   "lm2_formation_date": null,
   "weekly_formation_dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
   ],
-  "session_after_formation": 8,
+  "session_after_formation": 9,
   "cycle_phase": "retest_window_closed",
   "formation_stats": {
     "observed": 2226,
@@ -51,12 +52,24 @@
       "previous_selected": 35,
       "weekly_crossings": 9,
       "download_errors": 44
+    },
+    {
+      "formation_date": "2026-12-11",
+      "comparison_date": "2026-12-04",
+      "observed": 2221,
+      "eligible": 1716,
+      "d10": 172,
+      "swing_top20": 35,
+      "coverage": 0.9694456569183763,
+      "previous_selected": 35,
+      "weekly_crossings": 11,
+      "download_errors": 45
     }
   ],
   "lm2_formation_stats": null,
   "source_counts": {
     "monthly_candidates": 36,
-    "weekly_crossing_candidates": 9,
+    "weekly_crossing_candidates": 20,
     "lm2_candidates": 0,
     "monthly_signals": 3,
     "lm2_signals": 1,
@@ -67,10 +80,10 @@
     "operational_signals": 0
   },
   "scan_status": {
-    "expired": 10,
+    "expired": 17,
     "rejected_first_contact": 25,
     "rejected_current_trend": 3,
-    "waiting_expansion": 7
+    "waiting": 11
   },
   "scan_status_by_source": {
     "monthly": {
@@ -80,12 +93,13 @@
     },
     "lm2": {},
     "weekly": {
-      "waiting_expansion": 7,
-      "rejected_first_contact": 2
+      "expired": 7,
+      "rejected_first_contact": 2,
+      "waiting": 11
     }
   },
   "candidate_download_errors": 0,
-  "universe_size": null,
+  "universe_size": 2336,
   "candidates": [
     {
       "ticker": "SLS",
@@ -143,7 +157,7 @@
       "candidate_id": "monthly:2026-11-30:SLS",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "MRNA",
@@ -210,7 +224,7 @@
       "candidate_id": "monthly:2026-11-30:MRNA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "ATEX",
@@ -268,7 +282,7 @@
       "candidate_id": "monthly:2026-11-30:ATEX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "BAND",
@@ -334,7 +348,7 @@
       "candidate_id": "monthly:2026-11-30:BAND",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "DELL",
@@ -413,9 +427,9 @@
         ],
         "close": 334.1400146484375,
         "sma50": 426.4130749511719,
-        "sma200": 358.21837913513184,
+        "sma200": 358.21837966918946,
         "sma50_slope20": -0.15475413818266925,
-        "sma200_slope20": 0.06405920829684142,
+        "sma200_slope20": 0.0640592083157907,
         "max_close20": 376.17999267578125,
         "drawdown20": -0.11175495466495156,
         "return20": 0.017076114479607662
@@ -423,7 +437,7 @@
       "candidate_id": "monthly:2026-11-30:DELL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "AGL",
@@ -481,7 +495,7 @@
       "candidate_id": "monthly:2026-11-30:AGL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "SEZL",
@@ -547,7 +561,7 @@
       "candidate_id": "monthly:2026-11-30:SEZL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "ERAS",
@@ -614,7 +628,7 @@
       "candidate_id": "monthly:2026-11-30:ERAS",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "MXL",
@@ -704,7 +718,7 @@
       "candidate_id": "monthly:2026-11-30:MXL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "KOD",
@@ -770,7 +784,7 @@
       "candidate_id": "monthly:2026-11-30:KOD",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "LIND",
@@ -828,7 +842,7 @@
       "candidate_id": "monthly:2026-11-30:LIND",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "SYRE",
@@ -896,7 +910,7 @@
       "candidate_id": "monthly:2026-11-30:SYRE",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "HPE",
@@ -963,7 +977,7 @@
       "candidate_id": "monthly:2026-11-30:HPE",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "ABSI",
@@ -1021,7 +1035,7 @@
       "candidate_id": "monthly:2026-11-30:ABSI",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "FCEL",
@@ -1079,7 +1093,7 @@
       "candidate_id": "monthly:2026-11-30:FCEL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "VSAT",
@@ -1146,7 +1160,7 @@
       "candidate_id": "monthly:2026-11-30:VSAT",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "PLSE",
@@ -1212,7 +1226,7 @@
       "candidate_id": "monthly:2026-11-30:PLSE",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "BE",
@@ -1279,7 +1293,7 @@
       "candidate_id": "monthly:2026-11-30:BE",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "MU",
@@ -1346,7 +1360,7 @@
       "candidate_id": "monthly:2026-11-30:MU",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "DFTX",
@@ -1413,7 +1427,7 @@
       "candidate_id": "monthly:2026-11-30:DFTX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "OKTA",
@@ -1481,7 +1495,7 @@
       "candidate_id": "monthly:2026-11-30:OKTA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "VOR",
@@ -1539,7 +1553,7 @@
       "candidate_id": "monthly:2026-11-30:VOR",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "ORKA",
@@ -1606,7 +1620,7 @@
       "candidate_id": "monthly:2026-11-30:ORKA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "LBRX",
@@ -1664,7 +1678,7 @@
       "candidate_id": "monthly:2026-11-30:LBRX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "BFLY",
@@ -1730,7 +1744,7 @@
       "candidate_id": "monthly:2026-11-30:BFLY",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "STX",
@@ -1797,7 +1811,7 @@
       "candidate_id": "monthly:2026-11-30:STX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "UMC",
@@ -1863,7 +1877,7 @@
       "candidate_id": "monthly:2026-11-30:UMC",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "AAOI",
@@ -1954,7 +1968,7 @@
       "candidate_id": "monthly:2026-11-30:AAOI",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "VSXY",
@@ -2012,7 +2026,7 @@
       "candidate_id": "monthly:2026-11-30:VSXY",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "RLAY",
@@ -2078,7 +2092,7 @@
       "candidate_id": "monthly:2026-11-30:RLAY",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "TNGX",
@@ -2144,7 +2158,7 @@
       "candidate_id": "monthly:2026-11-30:TNGX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "AUGO",
@@ -2202,7 +2216,7 @@
       "candidate_id": "monthly:2026-11-30:AUGO",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "WDC",
@@ -2268,7 +2282,7 @@
       "candidate_id": "monthly:2026-11-30:WDC",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "CDNA",
@@ -2335,7 +2349,7 @@
       "candidate_id": "monthly:2026-11-30:CDNA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "ASX",
@@ -2401,7 +2415,7 @@
       "candidate_id": "monthly:2026-11-30:ASX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "IBTA",
@@ -2468,7 +2482,7 @@
       "candidate_id": "monthly:2026-11-30:IBTA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 8
+      "session_after_formation": 9
     },
     {
       "ticker": "SNDK",
@@ -2486,25 +2500,25 @@
       "contact_band_high": 105.4160319328308,
       "max_valid_close": 111.32809762954712,
       "max_event_volume": 96895592.0,
-      "status": "waiting_expansion",
-      "complete_days": 4,
-      "sessions_remaining": 1,
+      "status": "expired",
+      "complete_days": 5,
+      "sessions_remaining": 0,
       "expansion_seen": false,
       "expansion_date": null,
       "expansion_peak": null,
       "expansion_peak_atr": null,
       "first_contact_date": null,
       "latest_session": {
-        "date": "2026-12-10",
-        "day": 4,
-        "open": 91.27999877929688,
-        "high": 96.30000305175781,
-        "low": 84.30000305175781,
-        "close": 85.43000030517578,
-        "volume": 96902000.0,
-        "close_location": 0.09416643778483073,
-        "close_vs_level_atr": -1.4402748254942186,
-        "volume_ratio": 0.8000529064314917,
+        "date": "2026-12-11",
+        "day": 5,
+        "open": 86.61499786376953,
+        "high": 87.55999755859375,
+        "low": 82.62000274658203,
+        "close": 85.58999633789062,
+        "volume": 91912000.0,
+        "close_location": 0.6012139089877142,
+        "close_vs_level_atr": -1.4267435116588776,
+        "volume_ratio": 0.7588539218584887,
         "expansion_seen_before": false,
         "expansion_reached_today": false,
         "eligible_retest_day": false,
@@ -2513,7 +2527,7 @@
           "hold": false,
           "strong_close": false,
           "not_extended": true,
-          "volume_contraction": false
+          "volume_contraction": true
         }
       },
       "checks": null,
@@ -2522,11 +2536,11 @@
       "event_date": null,
       "entry_date": null,
       "entry_open": null,
-      "next_step": "Falta alcanzar el nivel mínimo de expansión",
+      "next_step": "Ventana cerrada: no hubo expansión",
       "candidate_id": "weekly:2026-12-04:SNDK",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
     },
     {
       "ticker": "KYMR",
@@ -2544,25 +2558,25 @@
       "contact_band_high": 174.99249649047852,
       "max_valid_close": 180.2974967956543,
       "max_event_volume": 1595900.0,
-      "status": "waiting_expansion",
-      "complete_days": 4,
-      "sessions_remaining": 1,
+      "status": "expired",
+      "complete_days": 5,
+      "sessions_remaining": 0,
       "expansion_seen": false,
       "expansion_date": null,
       "expansion_peak": null,
       "expansion_peak_atr": null,
       "first_contact_date": null,
       "latest_session": {
-        "date": "2026-12-10",
-        "day": 4,
-        "open": 163.27999877929688,
-        "high": 166.39999389648438,
-        "low": 158.39999389648438,
-        "close": 159.1699981689453,
-        "volume": 1166800.0,
-        "close_location": 0.09625053405761719,
-        "close_vs_level_atr": -1.241281565629328,
-        "volume_ratio": 0.5848988031831568,
+        "date": "2026-12-11",
+        "day": 5,
+        "open": 160.0,
+        "high": 162.7030029296875,
+        "low": 151.27000427246094,
+        "close": 153.0500030517578,
+        "volume": 11738000.0,
+        "close_location": 0.15568958176792705,
+        "close_vs_level_atr": -1.8180953983464134,
+        "volume_ratio": 5.884077949746224,
         "expansion_seen_before": false,
         "expansion_reached_today": false,
         "eligible_retest_day": false,
@@ -2571,7 +2585,7 @@
           "hold": false,
           "strong_close": false,
           "not_extended": true,
-          "volume_contraction": true
+          "volume_contraction": false
         }
       },
       "checks": null,
@@ -2580,11 +2594,11 @@
       "event_date": null,
       "entry_date": null,
       "entry_open": null,
-      "next_step": "Falta alcanzar el nivel mínimo de expansión",
+      "next_step": "Ventana cerrada: no hubo expansión",
       "candidate_id": "weekly:2026-12-04:KYMR",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
     },
     {
       "ticker": "WDC",
@@ -2602,32 +2616,32 @@
       "contact_band_high": 322.1063106724106,
       "max_valid_close": 335.0389027203567,
       "max_event_volume": 5844397.305218735,
-      "status": "waiting_expansion",
-      "complete_days": 4,
-      "sessions_remaining": 1,
+      "status": "expired",
+      "complete_days": 5,
+      "sessions_remaining": 0,
       "expansion_seen": false,
       "expansion_date": null,
       "expansion_peak": null,
       "expansion_peak_atr": null,
       "first_contact_date": null,
       "latest_session": {
-        "date": "2026-12-10",
-        "day": 4,
-        "open": 307.57000732421875,
-        "high": 321.79998779296875,
-        "low": 296.2300109863281,
-        "close": 296.739990234375,
-        "volume": 3844000.0,
-        "close_location": 0.01994445485435213,
-        "close_vs_level_atr": -0.7307129283902554,
-        "volume_ratio": 0.5261791489182316,
+        "date": "2026-12-11",
+        "day": 5,
+        "open": 297.0,
+        "high": 306.7099914550781,
+        "low": 290.1099853515625,
+        "close": 303.8900146484375,
+        "volume": 5118200.0,
+        "close_location": 0.8301219415790818,
+        "close_vs_level_atr": -0.45427861469836023,
+        "volume_ratio": 0.700595764826559,
         "expansion_seen_before": false,
         "expansion_reached_today": false,
         "eligible_retest_day": false,
         "checks": {
-          "contact": true,
+          "contact": false,
           "hold": false,
-          "strong_close": false,
+          "strong_close": true,
           "not_extended": true,
           "volume_contraction": true
         }
@@ -2638,11 +2652,11 @@
       "event_date": null,
       "entry_date": null,
       "entry_open": null,
-      "next_step": "Falta alcanzar el nivel mínimo de expansión",
+      "next_step": "Ventana cerrada: no hubo expansión",
       "candidate_id": "weekly:2026-12-04:WDC",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
     },
     {
       "ticker": "BFLY",
@@ -2660,25 +2674,25 @@
       "contact_band_high": 6.246375113725662,
       "max_valid_close": 6.479125112295151,
       "max_event_volume": 3246688.0,
-      "status": "waiting_expansion",
-      "complete_days": 4,
-      "sessions_remaining": 1,
+      "status": "expired",
+      "complete_days": 5,
+      "sessions_remaining": 0,
       "expansion_seen": false,
       "expansion_date": null,
       "expansion_peak": null,
       "expansion_peak_atr": null,
       "first_contact_date": null,
       "latest_session": {
-        "date": "2026-12-10",
-        "day": 4,
-        "open": 5.679999828338623,
-        "high": 5.900000095367432,
-        "low": 5.671999931335449,
-        "close": 5.710000038146973,
-        "volume": 2583500.0,
-        "close_location": 0.16666701523159003,
-        "close_vs_level_atr": -0.9022558085398923,
-        "volume_ratio": 0.6365871928562277,
+        "date": "2026-12-11",
+        "day": 5,
+        "open": 5.75,
+        "high": 5.78000020980835,
+        "low": 5.534999847412109,
+        "close": 5.559999942779541,
+        "volume": 3353900.0,
+        "close_location": 0.1020410546454575,
+        "close_vs_level_atr": -1.2244901722119688,
+        "volume_ratio": 0.8264175676874402,
         "expansion_seen_before": false,
         "expansion_reached_today": false,
         "eligible_retest_day": false,
@@ -2687,7 +2701,7 @@
           "hold": false,
           "strong_close": false,
           "not_extended": true,
-          "volume_contraction": true
+          "volume_contraction": false
         }
       },
       "checks": null,
@@ -2696,11 +2710,11 @@
       "event_date": null,
       "entry_date": null,
       "entry_open": null,
-      "next_step": "Falta alcanzar el nivel mínimo de expansión",
+      "next_step": "Ventana cerrada: no hubo expansión",
       "candidate_id": "weekly:2026-12-04:BFLY",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
     },
     {
       "ticker": "LIND",
@@ -2718,25 +2732,25 @@
       "contact_band_high": 40.87250030040741,
       "max_valid_close": 41.75750029087067,
       "max_event_volume": 1699704.0,
-      "status": "waiting_expansion",
-      "complete_days": 4,
-      "sessions_remaining": 1,
+      "status": "expired",
+      "complete_days": 5,
+      "sessions_remaining": 0,
       "expansion_seen": false,
       "expansion_date": null,
       "expansion_peak": null,
       "expansion_peak_atr": null,
       "first_contact_date": null,
       "latest_session": {
-        "date": "2026-12-10",
-        "day": 4,
-        "open": 40.400001525878906,
-        "high": 40.41999816894531,
-        "low": 40.369998931884766,
-        "close": 40.380001068115234,
-        "volume": 2757100.0,
-        "close_location": 0.2000457770656901,
-        "close_vs_level_atr": -0.028248156835784015,
-        "volume_ratio": 1.2976847733487713,
+        "date": "2026-12-11",
+        "day": 5,
+        "open": 40.40999984741211,
+        "high": 40.43000030517578,
+        "low": 40.34000015258789,
+        "close": 40.369998931884766,
+        "volume": 5076200.0,
+        "close_location": 0.3333192048488959,
+        "close_vs_level_atr": -0.03389908132067192,
+        "volume_ratio": 2.389216004669048,
         "expansion_seen_before": false,
         "expansion_reached_today": false,
         "eligible_retest_day": false,
@@ -2754,11 +2768,11 @@
       "event_date": null,
       "entry_date": null,
       "entry_open": null,
-      "next_step": "Falta alcanzar el nivel mínimo de expansión",
+      "next_step": "Ventana cerrada: no hubo expansión",
       "candidate_id": "weekly:2026-12-04:LIND",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
     },
     {
       "ticker": "PURR",
@@ -2791,10 +2805,10 @@
         "high": 7.916999816894531,
         "low": 7.190000057220459,
         "close": 7.210000038146973,
-        "volume": 8549900.0,
+        "volume": 8637100.0,
         "close_location": 0.027510299226893888,
         "close_vs_level_atr": -0.30452441078095877,
-        "volume_ratio": 0.6710406470948113,
+        "volume_ratio": 0.6778845568980449,
         "expansion_seen_before": true,
         "expansion_reached_today": true,
         "eligible_retest_day": true,
@@ -2825,7 +2839,7 @@
       "candidate_id": "weekly:2026-12-04:PURR",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
     },
     {
       "ticker": "TXG",
@@ -2891,7 +2905,7 @@
       "candidate_id": "weekly:2026-12-04:TXG",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
     },
     {
       "ticker": "XNCR",
@@ -2909,25 +2923,25 @@
       "contact_band_high": 41.091513872146606,
       "max_valid_close": 42.15453886985779,
       "max_event_volume": 1092996.0,
-      "status": "waiting_expansion",
-      "complete_days": 4,
-      "sessions_remaining": 1,
+      "status": "expired",
+      "complete_days": 5,
+      "sessions_remaining": 0,
       "expansion_seen": false,
       "expansion_date": null,
       "expansion_peak": null,
       "expansion_peak_atr": null,
       "first_contact_date": null,
       "latest_session": {
-        "date": "2026-12-10",
-        "day": 4,
-        "open": 39.40999984741211,
-        "high": 40.68000030517578,
-        "low": 39.029998779296875,
-        "close": 39.939998626708984,
-        "volume": 994900.0,
-        "close_location": 0.5515145490107227,
-        "close_vs_level_atr": -0.291621903490967,
-        "volume_ratio": 0.7282002861858597,
+        "date": "2026-12-11",
+        "day": 5,
+        "open": 40.08000183105469,
+        "high": 40.41999816894531,
+        "low": 37.76499938964844,
+        "close": 37.90999984741211,
+        "volume": 1200000.0,
+        "close_location": 0.05461413349578731,
+        "close_vs_level_atr": -1.2464436544694022,
+        "volume_ratio": 0.8783197742718181,
         "expansion_seen_before": false,
         "expansion_reached_today": false,
         "eligible_retest_day": false,
@@ -2936,7 +2950,7 @@
           "hold": false,
           "strong_close": false,
           "not_extended": true,
-          "volume_contraction": true
+          "volume_contraction": false
         }
       },
       "checks": null,
@@ -2945,11 +2959,11 @@
       "event_date": null,
       "entry_date": null,
       "entry_open": null,
-      "next_step": "Falta alcanzar el nivel mínimo de expansión",
+      "next_step": "Ventana cerrada: no hubo expansión",
       "candidate_id": "weekly:2026-12-04:XNCR",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
     },
     {
       "ticker": "ELVN",
@@ -2967,25 +2981,25 @@
       "contact_band_high": 54.49573726654053,
       "max_valid_close": 55.847212409973146,
       "max_event_volume": 728384.0,
-      "status": "waiting_expansion",
-      "complete_days": 4,
-      "sessions_remaining": 1,
+      "status": "expired",
+      "complete_days": 5,
+      "sessions_remaining": 0,
       "expansion_seen": false,
       "expansion_date": null,
       "expansion_peak": null,
       "expansion_peak_atr": null,
       "first_contact_date": null,
       "latest_session": {
-        "date": "2026-12-10",
-        "day": 4,
-        "open": 50.09000015258789,
-        "high": 50.85499954223633,
-        "low": 48.369998931884766,
-        "close": 49.439998626708984,
-        "volume": 742400.0,
-        "close_location": 0.43058327244146705,
-        "close_vs_level_atr": -1.6204519518540506,
-        "volume_ratio": 0.8153940778490466,
+        "date": "2026-12-11",
+        "day": 5,
+        "open": 49.11000061035156,
+        "high": 49.61000061035156,
+        "low": 48.150001525878906,
+        "close": 49.130001068115234,
+        "volume": 1721300.0,
+        "close_location": 0.6712329840879994,
+        "close_vs_level_atr": -1.7351405423546444,
+        "volume_ratio": 1.8905412529654688,
         "expansion_seen_before": false,
         "expansion_reached_today": false,
         "eligible_retest_day": false,
@@ -3003,11 +3017,418 @@
       "event_date": null,
       "entry_date": null,
       "entry_open": null,
-      "next_step": "Falta alcanzar el nivel mínimo de expansión",
+      "next_step": "Ventana cerrada: no hubo expansión",
       "candidate_id": "weekly:2026-12-04:ELVN",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 4
+      "session_after_formation": 5
+    },
+    {
+      "ticker": "ANRO",
+      "candidate_rank": 11,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.8023255813953487,
+      "swing_rank_percentile": 0.9418604651162791,
+      "universe_momentum_percentile": 0.9737762237762237,
+      "sma200_slope_percentile_d10": 0.5290697674418605,
+      "formation_close": 29.6299991607666,
+      "atr_abs20": 2.41584997177124,
+      "prior_adj_volume20": 701000.0,
+      "expansion_threshold": 30.23396165370941,
+      "contact_band_low": 29.026036667823792,
+      "contact_band_high": 30.23396165370941,
+      "max_valid_close": 31.441886639595033,
+      "max_event_volume": 560800.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:ANRO",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "MBX",
+      "candidate_rank": 13,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.7965116279069767,
+      "swing_rank_percentile": 0.9302325581395349,
+      "universe_momentum_percentile": 0.9592074592074592,
+      "sma200_slope_percentile_d10": 0.5406976744186046,
+      "formation_close": 78.91000366210938,
+      "atr_abs20": 6.11829948425293,
+      "prior_adj_volume20": 1134960.0,
+      "expansion_threshold": 80.43957853317261,
+      "contact_band_low": 77.38042879104614,
+      "contact_band_high": 80.43957853317261,
+      "max_valid_close": 83.49872827529907,
+      "max_event_volume": 907968.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:MBX",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "AMLX",
+      "candidate_rank": 20,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.7558139534883721,
+      "swing_rank_percentile": 0.8895348837209303,
+      "universe_momentum_percentile": 0.9807692307692307,
+      "sma200_slope_percentile_d10": 0.7790697674418605,
+      "formation_close": 30.5,
+      "atr_abs20": 1.7391998291015625,
+      "prior_adj_volume20": 1388275.0,
+      "expansion_threshold": 30.93479995727539,
+      "contact_band_low": 30.06520004272461,
+      "contact_band_high": 30.93479995727539,
+      "max_valid_close": 31.80439987182617,
+      "max_event_volume": 1110620.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:AMLX",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "SEZL",
+      "candidate_rank": 23,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.7325581395348837,
+      "swing_rank_percentile": 0.875,
+      "universe_momentum_percentile": 0.972027972027972,
+      "sma200_slope_percentile_d10": 0.7906976744186046,
+      "formation_close": 151.5,
+      "atr_abs20": 11.516900634765625,
+      "prior_adj_volume20": 564590.0,
+      "expansion_threshold": 154.3792251586914,
+      "contact_band_low": 148.6207748413086,
+      "contact_band_high": 154.3792251586914,
+      "max_valid_close": 160.1376754760742,
+      "max_event_volume": 451672.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:SEZL",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "ABSI",
+      "candidate_rank": 24,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.7306201550387597,
+      "swing_rank_percentile": 0.8662790697674418,
+      "universe_momentum_percentile": 0.9842657342657343,
+      "sma200_slope_percentile_d10": 0.9186046511627907,
+      "formation_close": 10.529999732971191,
+      "atr_abs20": 0.9433499813079834,
+      "prior_adj_volume20": 4833710.0,
+      "expansion_threshold": 10.765837228298187,
+      "contact_band_low": 10.294162237644196,
+      "contact_band_high": 10.765837228298187,
+      "max_valid_close": 11.23751221895218,
+      "max_event_volume": 3866968.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:ABSI",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "DNTH",
+      "candidate_rank": 28,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.7131782945736433,
+      "swing_rank_percentile": 0.8430232558139535,
+      "universe_momentum_percentile": 0.9638694638694638,
+      "sma200_slope_percentile_d10": 0.4941860465116279,
+      "formation_close": 100.70999908447266,
+      "atr_abs20": 6.791999816894531,
+      "prior_adj_volume20": 1414510.0,
+      "expansion_threshold": 102.40799903869629,
+      "contact_band_low": 99.01199913024902,
+      "contact_band_high": 102.40799903869629,
+      "max_valid_close": 105.80399894714355,
+      "max_event_volume": 1131608.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:DNTH",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "TWST",
+      "candidate_rank": 30,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.7073643410852714,
+      "swing_rank_percentile": 0.8313953488372093,
+      "universe_momentum_percentile": 0.9953379953379954,
+      "sma200_slope_percentile_d10": 0.7093023255813954,
+      "formation_close": 98.44000244140625,
+      "atr_abs20": 9.278500366210938,
+      "prior_adj_volume20": 2246335.0,
+      "expansion_threshold": 100.75962753295899,
+      "contact_band_low": 96.12037734985351,
+      "contact_band_high": 100.75962753295899,
+      "max_valid_close": 105.39887771606445,
+      "max_event_volume": 1797068.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:TWST",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "TRLV",
+      "candidate_rank": 32,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.686046511627907,
+      "swing_rank_percentile": 0.8197674418604651,
+      "universe_momentum_percentile": 0.953962703962704,
+      "sma200_slope_percentile_d10": 0.25,
+      "formation_close": 9.199999809265137,
+      "atr_abs20": 0.683099913597107,
+      "prior_adj_volume20": 2722810.0,
+      "expansion_threshold": 9.370774787664413,
+      "contact_band_low": 9.02922483086586,
+      "contact_band_high": 9.370774787664413,
+      "max_valid_close": 9.712324744462967,
+      "max_event_volume": 2178248.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:TRLV",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "CGON",
+      "candidate_rank": 33,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.6860465116279069,
+      "swing_rank_percentile": 0.811046511627907,
+      "universe_momentum_percentile": 0.9347319347319347,
+      "sma200_slope_percentile_d10": 0.4476744186046512,
+      "formation_close": 79.01000213623047,
+      "atr_abs20": 5.996600341796875,
+      "prior_adj_volume20": 2391885.0,
+      "expansion_threshold": 80.50915222167968,
+      "contact_band_low": 77.51085205078125,
+      "contact_band_high": 80.50915222167968,
+      "max_valid_close": 83.50745239257813,
+      "max_event_volume": 1913508.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:CGON",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "IOVA",
+      "candidate_rank": 34,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.6860465116279069,
+      "swing_rank_percentile": 0.811046511627907,
+      "universe_momentum_percentile": 0.9947552447552448,
+      "sma200_slope_percentile_d10": 0.7383720930232558,
+      "formation_close": 6.5,
+      "atr_abs20": 0.42950003147125243,
+      "prior_adj_volume20": 8887300.0,
+      "expansion_threshold": 6.607375007867813,
+      "contact_band_low": 6.392624992132187,
+      "contact_band_high": 6.607375007867813,
+      "max_valid_close": 6.822125023603439,
+      "max_event_volume": 7109840.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:IOVA",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
+    },
+    {
+      "ticker": "RNG",
+      "candidate_rank": 35,
+      "formation_date": "2026-12-11",
+      "swing_score": 0.6841085271317829,
+      "swing_rank_percentile": 0.8023255813953488,
+      "universe_momentum_percentile": 0.9825174825174825,
+      "sma200_slope_percentile_d10": 0.8255813953488372,
+      "formation_close": 67.86000061035156,
+      "atr_abs20": 3.53699951171875,
+      "prior_adj_volume20": 1375035.0,
+      "expansion_threshold": 68.74425048828125,
+      "contact_band_low": 66.97575073242187,
+      "contact_band_high": 68.74425048828125,
+      "max_valid_close": 70.51275024414062,
+      "max_event_volume": 1100028.0,
+      "status": "waiting",
+      "complete_days": 0,
+      "sessions_remaining": 5,
+      "expansion_seen": false,
+      "expansion_date": null,
+      "expansion_peak": null,
+      "expansion_peak_atr": null,
+      "first_contact_date": null,
+      "latest_session": null,
+      "checks": null,
+      "failed_conditions": [],
+      "grade": null,
+      "event_date": null,
+      "entry_date": null,
+      "entry_open": null,
+      "next_step": "Esperando las sesiones posteriores a la formación",
+      "candidate_id": "weekly:2026-12-11:RNG",
+      "source": "weekly",
+      "formation_frequency": "weekly",
+      "session_after_formation": 0
     }
   ],
   "signals": [
@@ -3326,9 +3747,9 @@
         ],
         "close": 334.1400146484375,
         "sma50": 426.4130749511719,
-        "sma200": 358.21837913513184,
+        "sma200": 358.21837966918946,
         "sma50_slope20": -0.15475413818266925,
-        "sma200_slope20": 0.06405920829684142,
+        "sma200_slope20": 0.0640592083157907,
         "max_close20": 376.17999267578125,
         "drawdown20": -0.11175495466495156,
         "return20": 0.017076114479607662
