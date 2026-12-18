@@ -21,15 +21,15 @@
     "lm2": "MTR-LM2-v2.0",
     "weekly": "MTR-Weekly-Cross-v2.0"
   },
-  "generated_at": "2026-12-17T03:22:37+00:00",
-  "cutoff": "2026-12-16",
+  "generated_at": "2026-12-18T02:31:57+00:00",
+  "cutoff": "2026-12-17",
   "formation_date": "2026-11-30",
   "monthly_formation_date": "2026-11-30",
   "lm2_formation_date": null,
   "weekly_formation_dates": [
     "2026-12-11"
   ],
-  "session_after_formation": 12,
+  "session_after_formation": 13,
   "cycle_phase": "retest_window_closed",
   "formation_stats": {
     "observed": 2226,
@@ -145,7 +145,7 @@
       "candidate_id": "monthly:2026-11-30:SLS",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "MRNA",
@@ -212,7 +212,7 @@
       "candidate_id": "monthly:2026-11-30:MRNA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "ATEX",
@@ -270,7 +270,7 @@
       "candidate_id": "monthly:2026-11-30:ATEX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "BAND",
@@ -336,7 +336,7 @@
       "candidate_id": "monthly:2026-11-30:BAND",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "DELL",
@@ -415,9 +415,9 @@
         ],
         "close": 334.1400146484375,
         "sma50": 426.4130749511719,
-        "sma200": 358.21837890625,
+        "sma200": 358.21837955474854,
         "sma50_slope20": -0.15475413818266925,
-        "sma200_slope20": 0.06405920858153635,
+        "sma200_slope20": 0.06405920833756684,
         "max_close20": 376.17999267578125,
         "drawdown20": -0.11175495466495156,
         "return20": 0.017076114479607662
@@ -425,7 +425,7 @@
       "candidate_id": "monthly:2026-11-30:DELL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "AGL",
@@ -483,7 +483,7 @@
       "candidate_id": "monthly:2026-11-30:AGL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "SEZL",
@@ -549,7 +549,7 @@
       "candidate_id": "monthly:2026-11-30:SEZL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "ERAS",
@@ -616,7 +616,7 @@
       "candidate_id": "monthly:2026-11-30:ERAS",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "MXL",
@@ -706,7 +706,7 @@
       "candidate_id": "monthly:2026-11-30:MXL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "KOD",
@@ -772,7 +772,7 @@
       "candidate_id": "monthly:2026-11-30:KOD",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "LIND",
@@ -830,7 +830,7 @@
       "candidate_id": "monthly:2026-11-30:LIND",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "SYRE",
@@ -898,7 +898,7 @@
       "candidate_id": "monthly:2026-11-30:SYRE",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "HPE",
@@ -965,7 +965,7 @@
       "candidate_id": "monthly:2026-11-30:HPE",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "ABSI",
@@ -1023,7 +1023,7 @@
       "candidate_id": "monthly:2026-11-30:ABSI",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "FCEL",
@@ -1081,7 +1081,7 @@
       "candidate_id": "monthly:2026-11-30:FCEL",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "VSAT",
@@ -1148,7 +1148,7 @@
       "candidate_id": "monthly:2026-11-30:VSAT",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "PLSE",
@@ -1214,7 +1214,7 @@
       "candidate_id": "monthly:2026-11-30:PLSE",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "BE",
@@ -1281,7 +1281,7 @@
       "candidate_id": "monthly:2026-11-30:BE",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "MU",
@@ -1348,7 +1348,7 @@
       "candidate_id": "monthly:2026-11-30:MU",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "DFTX",
@@ -1415,7 +1415,7 @@
       "candidate_id": "monthly:2026-11-30:DFTX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "OKTA",
@@ -1483,7 +1483,7 @@
       "candidate_id": "monthly:2026-11-30:OKTA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "VOR",
@@ -1541,7 +1541,7 @@
       "candidate_id": "monthly:2026-11-30:VOR",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "ORKA",
@@ -1608,7 +1608,7 @@
       "candidate_id": "monthly:2026-11-30:ORKA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "LBRX",
@@ -1666,7 +1666,7 @@
       "candidate_id": "monthly:2026-11-30:LBRX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "BFLY",
@@ -1732,7 +1732,7 @@
       "candidate_id": "monthly:2026-11-30:BFLY",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "STX",
@@ -1799,7 +1799,7 @@
       "candidate_id": "monthly:2026-11-30:STX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "UMC",
@@ -1865,7 +1865,7 @@
       "candidate_id": "monthly:2026-11-30:UMC",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "AAOI",
@@ -1956,7 +1956,7 @@
       "candidate_id": "monthly:2026-11-30:AAOI",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "VSXY",
@@ -2014,7 +2014,7 @@
       "candidate_id": "monthly:2026-11-30:VSXY",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "RLAY",
@@ -2080,7 +2080,7 @@
       "candidate_id": "monthly:2026-11-30:RLAY",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "TNGX",
@@ -2146,7 +2146,7 @@
       "candidate_id": "monthly:2026-11-30:TNGX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "AUGO",
@@ -2204,7 +2204,7 @@
       "candidate_id": "monthly:2026-11-30:AUGO",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "WDC",
@@ -2270,7 +2270,7 @@
       "candidate_id": "monthly:2026-11-30:WDC",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "CDNA",
@@ -2337,7 +2337,7 @@
       "candidate_id": "monthly:2026-11-30:CDNA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "ASX",
@@ -2403,7 +2403,7 @@
       "candidate_id": "monthly:2026-11-30:ASX",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "IBTA",
@@ -2470,7 +2470,7 @@
       "candidate_id": "monthly:2026-11-30:IBTA",
       "source": "monthly",
       "formation_frequency": "monthly",
-      "session_after_formation": 12
+      "session_after_formation": 13
     },
     {
       "ticker": "ANRO",
@@ -2528,7 +2528,7 @@
       "candidate_id": "weekly:2026-12-11:ANRO",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "MBX",
@@ -2594,7 +2594,7 @@
       "candidate_id": "weekly:2026-12-11:MBX",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "AMLX",
@@ -2652,7 +2652,7 @@
       "candidate_id": "weekly:2026-12-11:AMLX",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "SEZL",
@@ -2720,7 +2720,7 @@
       "candidate_id": "weekly:2026-12-11:SEZL",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "ABSI",
@@ -2753,10 +2753,10 @@
         "high": 8.319999694824219,
         "low": 6.284999847412109,
         "close": 7.869999885559082,
-        "volume": 24174600.0,
+        "volume": 24228100.0,
         "close_location": 0.778869856016256,
         "close_vs_level_atr": -2.8197380612908254,
-        "volume_ratio": 5.001251626597376,
+        "volume_ratio": 5.0123197295659025,
         "expansion_seen_before": true,
         "expansion_reached_today": false,
         "eligible_retest_day": true,
@@ -2778,7 +2778,7 @@
       "candidate_id": "weekly:2026-12-11:ABSI",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "DNTH",
@@ -2846,7 +2846,7 @@
       "candidate_id": "weekly:2026-12-11:DNTH",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "TWST",
@@ -2912,7 +2912,7 @@
       "candidate_id": "weekly:2026-12-11:TWST",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "TRLV",
@@ -2970,7 +2970,7 @@
       "candidate_id": "weekly:2026-12-11:TRLV",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "CGON",
@@ -3028,7 +3028,7 @@
       "candidate_id": "weekly:2026-12-11:CGON",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "IOVA",
@@ -3096,7 +3096,7 @@
       "candidate_id": "weekly:2026-12-11:IOVA",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     },
     {
       "ticker": "RNG",
@@ -3164,7 +3164,7 @@
       "candidate_id": "weekly:2026-12-11:RNG",
       "source": "weekly",
       "formation_frequency": "weekly",
-      "session_after_formation": 3
+      "session_after_formation": 4
     }
   ],
   "signals": [
@@ -3483,9 +3483,9 @@
         ],
         "close": 334.1400146484375,
         "sma50": 426.4130749511719,
-        "sma200": 358.21837890625,
+        "sma200": 358.21837955474854,
         "sma50_slope20": -0.15475413818266925,
-        "sma200_slope20": 0.06405920858153635,
+        "sma200_slope20": 0.06405920833756684,
         "max_close20": 376.17999267578125,
         "drawdown20": -0.11175495466495156,
         "return20": 0.017076114479607662
