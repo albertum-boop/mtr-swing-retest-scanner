@@ -2,7 +2,7 @@
   "method_version": "MTR-Multitemporal-v2.0",
   "operational_version": "MTR-Multitemporal-v2.1",
   "reference_signals": 323,
-  "updated_at": "2026-12-23T03:27:52+00:00",
+  "updated_at": "2026-12-24T03:32:09+00:00",
   "signals": [
     {
       "signal_id": "MTR-Weekly-Cross-v2.0:QNST:2019-01-17",
@@ -33095,10 +33095,10 @@
           "price_above_sma50"
         ],
         "close": 892.529541015625,
-        "sma50": 969.1665673828124,
-        "sma200": 524.5716875457764,
-        "sma50_slope20": 0.11283478442110151,
-        "sma200_slope20": 0.16028076142027237,
+        "sma50": 969.1665795898438,
+        "sma200": 524.5716918945312,
+        "sma50_slope20": 0.1128347797199134,
+        "sma200_slope20": 0.16028076066175334,
         "max_close20": 991.4839477539062,
         "drawdown20": -0.09980434576117059,
         "return20": -0.04871162169604615
@@ -34181,9 +34181,9 @@
         "failed_conditions": [],
         "close": 540.9906005859375,
         "sma50": 485.8196368408203,
-        "sma200": 290.06490325927734,
+        "sma200": 290.0649030685425,
         "sma50_slope20": 0.11769593816572499,
-        "sma200_slope20": 0.16704539076880853,
+        "sma200_slope20": 0.16704539071788083,
         "max_close20": 587.5860595703125,
         "drawdown20": -0.07929980336573872,
         "return20": 0.10065013259883715
@@ -34437,14 +34437,14 @@
         "failed_conditions": [
           "sma50_rising20"
         ],
-        "close": 945.5700073242188,
-        "sma50": 855.4062841796875,
-        "sma200": 646.9053271484376,
-        "sma50_slope20": -0.00562898938822376,
-        "sma200_slope20": 0.10264672538803454,
-        "max_close20": 945.5700073242188,
+        "close": 944.3497924804688,
+        "sma50": 854.3024328613282,
+        "sma200": 646.0705320739746,
+        "sma50_slope20": -0.005628989344427127,
+        "sma200_slope20": 0.1026467249424543,
+        "max_close20": 944.3497924804688,
         "drawdown20": 0.0,
-        "return20": 0.17041586799176933
+        "return20": 0.17041585841806905
       },
       "operational_actionable": false,
       "operational_suppressed_by_cooldown": null,
@@ -35126,9 +35126,9 @@
         ],
         "close": 334.1400146484375,
         "sma50": 426.4130749511719,
-        "sma200": 358.21837966918946,
+        "sma200": 358.21837955474854,
         "sma50_slope20": -0.15475413818266925,
-        "sma200_slope20": 0.0640592083157907,
+        "sma200_slope20": 0.06405920833756684,
         "max_close20": 376.17999267578125,
         "drawdown20": -0.11175495466495156,
         "return20": 0.017076114479607662
@@ -35178,6 +35178,134 @@
       "operational_suppressed_by_cooldown": null,
       "operational_cooldown_gap_sessions": null,
       "operational_reason": "trend_rejected",
+      "reference_complete": false
+    },
+    {
+      "signal_id": "MTR-Weekly-Cross-v2.0:PANW:2026-12-22",
+      "method_version": "MTR-Multitemporal-v2.0",
+      "grade": "A",
+      "ticker": "PANW",
+      "formation_date": "2026-12-18",
+      "event_date": "2026-12-22",
+      "event_day": 2,
+      "formation_close": 487.45001220703125,
+      "atr_abs20": 26.857498168945312,
+      "adv20": 3830345027.0921326,
+      "universe_momentum_percentile": 0.954727793696275,
+      "swing_score": 0.7009523809523809,
+      "swing_rank_percentile": 0.8342857142857143,
+      "momentum_percentile_d10": 0.5485714285714286,
+      "atr_percentile_d10": 0.5942857142857143,
+      "return_volume_percentile_d10": 0.96,
+      "sma200_slope_percentile_d10": 0.8857142857142857,
+      "expansion_peak_atr": 0.5290884268404717,
+      "pullback_from_peak_atr": -0.3269105232388689,
+      "close_vs_level_atr": 0.20217790360160284,
+      "close_location": 0.7235211210697318,
+      "event_volume_ratio": 0.6649286772161177,
+      "event_volume_change": -0.3350713227838823,
+      "event_body_atr": 0.13441370623697185,
+      "event_body_return": 0.007378371758337554,
+      "event_open": 489.2699890136719,
+      "event_high": 496.42999267578125,
+      "event_low": 483.5899963378906,
+      "event_close": 492.8800048828125,
+      "entry_rule": "Apertura ajustada de la siguiente sesión",
+      "entry_date": null,
+      "entry_open": null,
+      "r5": null,
+      "mfe5": null,
+      "mae5": null,
+      "r10": null,
+      "mfe10": null,
+      "mae10": null,
+      "base_retest_grade": "B",
+      "weekly_grade": "A",
+      "weekly_quality_points": 2,
+      "weekly_quality_checks": {
+        "momentum": false,
+        "controlled_atr": true,
+        "swing_rank": false,
+        "retest_extension": true
+      },
+      "weekly_formation_volume_confirmation": false,
+      "formation_relative_volume5_20": -0.08719991393663529,
+      "operational_version": "MTR-Multitemporal-v2.1",
+      "trend_gate": {
+        "policy_version": "MTR-TrendGate-v1.0",
+        "as_of": "2026-12-22",
+        "status": "pass",
+        "passed": true,
+        "checks": {
+          "price_above_sma50": true,
+          "sma50_above_sma200": true,
+          "sma50_rising20": true,
+          "sma200_rising20": true,
+          "drawdown20_within_limit": true
+        },
+        "failed_conditions": [],
+        "close": 492.8800048828125,
+        "sma50": 385.24900146484373,
+        "sma200": 310.38980018615723,
+        "sma50_slope20": 0.04969219122457491,
+        "sma200_slope20": 0.0992901664273822,
+        "max_close20": 493.260009765625,
+        "drawdown20": -0.0007703946707398046,
+        "return20": 0.3945619078654585
+      },
+      "source": "weekly",
+      "signal_sources": [
+        "weekly"
+      ],
+      "is_confluence": false,
+      "monthly_grade": null,
+      "lm2_grade": null,
+      "source_grades": {
+        "weekly": "A"
+      },
+      "formation_dates": {
+        "weekly": "2026-12-18"
+      },
+      "source_method_versions": {
+        "weekly": "MTR-Weekly-Cross-v2.0"
+      },
+      "source_signal_ids": {
+        "weekly": "MTR-Weekly-Cross-v2.0:PANW:2026-12-22"
+      },
+      "source_details": {
+        "weekly": {
+          "formation_date": "2026-12-18",
+          "formation_close": 487.45001220703125,
+          "atr_abs20": 26.857498168945312,
+          "adv20": 3830345027.0921326,
+          "universe_momentum_percentile": 0.954727793696275,
+          "swing_score": 0.7009523809523809,
+          "swing_rank_percentile": 0.8342857142857143,
+          "momentum_percentile_d10": 0.5485714285714286,
+          "atr_percentile_d10": 0.5942857142857143,
+          "return_volume_percentile_d10": 0.96,
+          "sma200_slope_percentile_d10": 0.8857142857142857,
+          "formation_relative_volume5_20": -0.08719991393663529,
+          "weekly_quality_points": 2,
+          "weekly_quality_checks": {
+            "momentum": false,
+            "controlled_atr": true,
+            "swing_rank": false,
+            "retest_extension": true
+          },
+          "weekly_formation_volume_confirmation": false,
+          "close_vs_level_atr": 0.20217790360160284,
+          "close_location": 0.7235211210697318,
+          "event_volume_ratio": 0.6649286772161177
+        }
+      },
+      "cooldown_sessions": 10,
+      "suppressed_by_cooldown": null,
+      "actionable": true,
+      "operational_actionable": true,
+      "operational_suppressed_by_cooldown": null,
+      "operational_cooldown_gap_sessions": null,
+      "operational_reason": null,
       "reference_complete": false
     },
     {
